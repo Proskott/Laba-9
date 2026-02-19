@@ -1,0 +1,6 @@
+Khodakivskiy/
+__pycache__/
+*.pyc
+.env
+.idea/
+.vscode/
